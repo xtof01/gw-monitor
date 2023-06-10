@@ -71,7 +71,7 @@ void help(void)
 
 void version(void)
 {
-    printf(PACKAGE_STRING "\n"
+    printf(PACKAGE_NAME " " PACKAGE_VERSION "\n"
            "Copyright (C) 2017 Christof Efkemann.\n"
            "License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>.\n"
            "This is free software: you are free to change and redistribute it.\n"
